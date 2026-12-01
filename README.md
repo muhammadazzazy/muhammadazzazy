@@ -23,7 +23,7 @@ Here are some ideas to get you started:
 -->
 
 <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Montserrat&weight=500&size=25&duration=4500&pause=500&color=CB2957&width=435&lines=Hello%2C+it's+Muhammad+Azzazy;Full+Stack+Engineer" alt="Full Stack Engineer"/>
+    <img src="https://readme-typing-svg.herokuapp.com?font=Montserrat&weight=500&size=25&duration=4500&pause=500&color=CB2957&width=435&lines=Hello%2C+it's+Muhammad+Azzazy;Full-Stack+Engineer" alt="Full Stack Engineer"/>
 </a>
 
 I am a software engineer and technologist with about 2 years of experience in the domains of software development, automation, research, and information technology (IT) operations. Currently, I am a Full-Stack Engineer at [Deloitte](https://deloitte.com) Innovation Hub (DIH), where I have gained hands-on experience in Python, Spring Boot, React, Docker, Postgres, Google Cloud Platform (GCP), and Azure Logic Apps.
