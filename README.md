@@ -43,9 +43,9 @@ Previously, I worked at [Huawei](https://huawei.com) as an Operations Engineer, 
 
 ### Connect with me!
 
+[![Dev][dev-shield]][dev-url]
 [![LinkedIn][linkedin-shield]][linkedin-url]
 [![X][x-shield]][x-url]
-[![Dev][dev-shield]][dev-url]
 [![Peerlist][peerlist-shield]][peerlist-url]
 
 <!--
