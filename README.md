@@ -45,6 +45,7 @@ Previously, I worked at [Huawei](https://huawei.com) as an Operations Engineer, 
 
 [![LinkedIn][linkedin-shield]][linkedin-url]
 [![X][x-shield]][x-url]
+[![Dev][dev-shield]][dev-url]
 [![Peerlist][peerlist-shield]][peerlist-url]
 
 <!--
@@ -58,7 +59,8 @@ Previously, I worked at [Huawei](https://huawei.com) as an Operations Engineer, 
 <!--
      Thanks for being my guest <3
 -->
-
+[dev-shield]: https://img.shields.io/badge/DEV-000000?style=for-the-badge&logo=linkedin&logoColor=white
+[dev-url]: https://dev.to/muhammadazzazy
 [linkedin-shield]: https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white
 [linkedin-url]: https://linkedin.com/in/muhammad-azzazy
 [x-shield]: https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white
